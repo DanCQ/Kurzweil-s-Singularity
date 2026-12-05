@@ -10,7 +10,12 @@ It covers 66 predictions drawn from *The Age of Spiritual Machines* (1999), *The
 - `data/predictions.json`: all prediction data (year, prediction, outcome, status, source).
 - `_headers`: cache and content-type headers for Netlify-style hosts.
 - `page-source/kurzweil-singularity.canvas.tsx`: source of the Grok Bot Page version of the same timeline, kept for reference. It runs inside Grok Bot's canvas runtime, not as a standalone file.
+- `source/`: the readable Vite/React project used to build this app.
 - `INSTALL.md`: hosting (Netlify, GitHub Pages, Cloudflare Pages) and Android install instructions.
+
+## Readable source
+
+The readable Vite/React source is in `source/`. To rebuild the app, go into that folder, run `npm install`, then `npm run build`.
 
 ## Run locally
 
