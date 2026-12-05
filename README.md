@@ -1,5 +1,7 @@
 # Kurzweil Singularity
 
+**Live site:** [https://dancq.github.io/Kurzweil-s-Singularity/](https://dancq.github.io/Kurzweil-s-Singularity/)
+
 An interactive timeline of Ray Kurzweil's predictions on the road to the Technological Singularity (~2045) and the post-singularity scenarios after it. Predictions are ordered by year. Each one shows what was predicted, what actually happened (with years), and a status: Accurate, Partial, Late, Inaccurate, Pending, or On Track.
 
 It covers 66 predictions drawn from *The Age of Spiritual Machines* (1999), *The Singularity Is Near* (2005), and *The Singularity Is Nearer* (2024), in three sections: Pre-Singularity, The Singularity (~2045), and Post-Singularity. The theme is a dark cyan and purple neon design.
